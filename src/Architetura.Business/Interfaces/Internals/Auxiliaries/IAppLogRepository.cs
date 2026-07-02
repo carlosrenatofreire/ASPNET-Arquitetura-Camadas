@@ -1,10 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Architetura.Business.Interfaces.Shareds;
+using Architetura.Business.Models.Internals.Auxiliaries;
 
 namespace Architetura.Business.Interfaces.Internals.Auxiliaries
 {
-    internal class IAppLogRepository
+    public interface IAppLogRepository : IRepository<AppLog>
     {
+        Task<List<AppLog>> GetAllWithUser();
+        Task<List<AppLog>> GetAllByUserId(Guid userId);
+        Task<List<AppLog>> GetByDateRange(DateTime from, DateTime to);
+        Task<AppLog> GetAppLogAndUserByUserId(Guid userId);
     }
 }
