@@ -8,7 +8,8 @@
 
   <ItemGroup>
     <Folder Include="Interfaces\Externals\" />
-    <Folder Include="Services\" />
+    <Folder Include="Services\Externals\" />
+    <Folder Include="Services\Middlewares\" />
   </ItemGroup>
 
   <ItemGroup>
