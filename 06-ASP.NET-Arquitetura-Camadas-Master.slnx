@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/1 - Frontend/">
+    <Project Path="src/Arquitetura.Api/Arquitetura.Api.csproj" />
+    <Project Path="src/Arquitetura.Mvc/Arquitetura.Mvc.csproj" Id="5e5210ab-3891-4f09-87db-ae3f557655f6" />
+  </Folder>
+  <Folder Name="/2 - Backend/">
+    <Project Path="src/Architetura.Business/Architetura.Business.csproj" />
+    <Project Path="src/Arquitetura.Data/Arquitetura.Data.csproj" />
+    <Project Path="src/Arquitetura.Helper/Arquitetura.Helper.csproj" />
+  </Folder>
+  <Folder Name="/3 - Tests/">
+    <Project Path="src/Arquitetura.Test/Arquitetura.Test.csproj" Id="d4da8064-9792-4ab9-b3f6-7e8d4e8f80b9" />
+  </Folder>
+</Solution>
